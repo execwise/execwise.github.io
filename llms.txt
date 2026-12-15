@@ -9,6 +9,14 @@
 - [Caietul de probă pentru alegerea aplicației](https://execwise.github.io/alegerea-aplicatiei/): Ce se verifică pe dosarele biroului în perioada de probă a unei aplicații. PDF: https://execwise.github.io/assets/pdf/alegerea-aplicatiei.pdf
 - [Fișa de portabilitate a datelor biroului](https://execwise.github.io/portabilitatea-datelor/): Ce date pleacă odată cu biroul, în ce formate, și ce se scrie în contract. PDF: https://execwise.github.io/assets/pdf/portabilitatea-datelor.pdf
 - [Matricea de roluri într-un birou de executor](https://execwise.github.io/roluri/): Cine decide, cine pregătește și cine consultă în fiecare activitate a biroului. PDF: https://execwise.github.io/assets/pdf/roluri.pdf
+- [Șablonul Excel de evidență a dosarelor](https://execwise.github.io/evidenta-excel/): Fișier Excel de evidență a dosarelor, cu zilele de la solicitarea scrisă calculate singure. PDF: https://execwise.github.io/assets/pdf/evidenta-excel.pdf
+- [Termenul care cade într-o zi nelucrătoare](https://execwise.github.io/zile-nelucratoare/): Când se prelungește un termen: regula, sărbătorile legale din 2026 și 2027 și un verificator. PDF: https://execwise.github.io/assets/pdf/zile-nelucratoare.pdf
+- [Lista de verificare a conținutului dosarului de executare](https://execwise.github.io/dosarul-de-executare/): Ce trebuie să conțină dosarul de executare, pe etape, cu temeiul fiecărui punct. PDF: https://execwise.github.io/assets/pdf/dosarul-de-executare.pdf
+- [Șablonul de registru al activităților de prelucrare (GDPR art. 30)](https://execwise.github.io/registru-gdpr/): Registrul activităților de prelucrare (art. 30 GDPR), cu rânduri tipice pentru un birou. PDF: https://execwise.github.io/assets/pdf/registru-gdpr.pdf
+
+## Fișier de descărcat
+
+- [Șablonul Excel de evidență a dosarelor (XLSX)](https://execwise.github.io/assets/xlsx/evidenta-dosare.xlsx)
 
 ## Date
 

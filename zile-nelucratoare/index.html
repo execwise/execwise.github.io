@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termenul care cade într-o zi nelucrătoare · Trusa executorului</title>
+<meta name="description" content="Termenul care se împlinește într-o zi nelucrătoare se prelungește (art. 181 C.proc.civ.). Sărbători legale 2026 și 2027, Paștele ortodox, verificator pentru o dată.">
+<link rel="canonical" href="https://execwise.github.io/zile-nelucratoare/">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="Trusa executorului">
+<meta property="og:title" content="Termenul care cade într-o zi nelucrătoare · Trusa executorului">
+<meta property="og:description" content="Termenul care se împlinește într-o zi nelucrătoare se prelungește (art. 181 C.proc.civ.). Sărbători legale 2026 și 2027, Paștele ortodox, verificator pentru o dată.">
+<meta property="og:url" content="https://execwise.github.io/zile-nelucratoare/">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style media="print">@page{@bottom-right{content:url("../assets/qr/zile-nelucratoare.svg")}}</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Termenul care cade într-o zi nelucrătoare",
+  "url": "https://execwise.github.io/zile-nelucratoare/",
+  "description": "Termenul care se împlinește într-o zi nelucrătoare se prelungește (art. 181 C.proc.civ.). Sărbători legale 2026 și 2027, Paștele ortodox, verificator pentru o dată.",
+  "inLanguage": "ro",
+  "dateModified": "2026-12-15",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Trusa executorului",
+    "url": "https://execwise.github.io/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ExecWise",
+    "url": "https://execwise.ro",
+    "sameAs": [
+      "https://github.com/execwise"
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<header class="topbar"><div class="in">
+<a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="32" height="32"><span>Trusa executorului</span></a>
+<nav aria-label="Fișe"><a href="../">Toate fișele</a><a href="../perimare/">Perimare</a><a href="../onorariu/">Onorariu</a><a href="../evidenta-excel/">Evidență Excel</a><a href="../zile-nelucratoare/" aria-current="page">Zile nelucrătoare</a><a href="../dosarul-de-executare/">Dosarul de executare</a></nav>
+</div></header>
+<main class="wrap">
+<p class="crumb"><a href="../">Trusa executorului</a> / Zile nelucrătoare</p>
+<h1>Termenul care cade într-o zi nelucrătoare</h1>
+<p class="lead">Regula de calcul a termenelor procedurale, lista sărbătorilor legale din 2026 și 2027 și un verificator pentru o dată.</p>
+<div class="actions no-print">
+<button class="btn p" type="button" onclick="window.print()">Tipărește / PDF</button>
+<a class="btn s" href="../assets/pdf/zile-nelucratoare.pdf" download>Descarcă PDF</a>
+</div>
+<p class="verified">Verificat la 15.12.2026</p>
+
+<div class="rule">
+<p><strong>Regula.</strong> Când ultima zi a unui termen cade într-o zi nelucrătoare, termenul se prelungește până în prima zi lucrătoare care urmează (art. 181 alin. (2) din Codul de procedură civilă).</p>
+<p>Calculul termenelor procedurale se face după art. 181 alin. (1): termenul pe zile nu include ziua de la care începe și nici ziua în care se împlinește; termenul pe săptămâni, luni sau ani se împlinește în ziua corespunzătoare din ultima săptămână, lună sau din ultimul an. Dacă ultima lună nu are zi corespunzătoare, termenul se împlinește în ultima zi a lunii.</p>
+</div>
+<div class="example"><p><strong>Exemplu de calcul.</strong> Un termen de 15 zile curge de la comunicarea din 26 martie 2026 (joi). Ziua comunicării nu intră în calcul: se numără 15 zile întregi, de la 27 martie la 10 aprilie. Nici ziua în care termenul se împlinește nu intră în calcul, deci ultima zi a termenului este 11 aprilie 2026 (sâmbătă). Urmează duminica 12 aprilie (Paștele) și luni 13 aprilie (a doua zi de Paști). Termenul se prelungește până marți, 14 aprilie 2026.</p></div>
+<div class="verif no-print">
+<h2>Verificator pentru o dată</h2>
+<p class="t">Alegeți ultima zi a termenului. Calculul se face pe calculatorul dumneavoastră, fără trimitere de date.</p>
+<p><label for="zi-data"><strong>Data:</strong></label> <input type="date" id="zi-data" min="2024-01-01" max="2099-12-31"></p>
+<p id="zi-rez" class="verif-rez" aria-live="polite" role="status"></p>
+<p class="t">Verificatorul include sâmbetele, duminicile și sărbătorile legale din art. 139 alin. (1) Codul muncii. Zilele libere stabilite prin hotărâre a Guvernului pentru sistemul bugetar (art. 139 alin. (4)) nu sunt incluse; verificați-le separat pentru anul în curs.</p>
+</div>
+<script>
+(function(){
+var Z=["duminică","luni","marți","miercuri","joi","vineri","sâmbătă"];
+var L=["ianuarie","februarie","martie","aprilie","mai","iunie","iulie","august","septembrie","octombrie","noiembrie","decembrie"];
+function paste(y){var a=y%4,b=y%7,c=y%19,d=(19*c+15)%30,e=(2*a+4*b-d+34)%7,s=d+e+114,m=Math.floor(s/31),z=s%31+1;return Date.UTC(y,m-1,z+13);}
+function dayMs(y,m,d){return Date.UTC(y,m-1,d);}
+function sarb(y){var p=paste(y),Dz=86400000;return [
+[dayMs(y,1,1),"Anul Nou, prima zi"],[dayMs(y,1,2),"Anul Nou, a doua zi"],[dayMs(y,1,6),"Botezul Domnului (Boboteaza)"],
+[dayMs(y,1,7),"Soborul Sfântului Ioan Botezătorul"],[dayMs(y,1,24),"Ziua Unirii Principatelor Române"],
+[p-2*Dz,"Vinerea Mare"],[p,"Paștele ortodox, prima zi"],[p+Dz,"Paștele ortodox, a doua zi"],
+[dayMs(y,5,1),"Ziua Muncii"],[dayMs(y,6,1),"1 iunie"],[p+49*Dz,"Rusaliile, prima zi"],[p+50*Dz,"Rusaliile, a doua zi"],
+[dayMs(y,8,15),"Adormirea Maicii Domnului"],[dayMs(y,11,30),"Sfântul Apostol Andrei"],[dayMs(y,12,1),"Ziua Națională a României"],
+[dayMs(y,12,25),"Crăciunul, prima zi"],[dayMs(y,12,26),"Crăciunul, a doua zi"]];}
+function motiv(t){var w=new Date(t).getUTCDay();if(w===0||w===6){return Z[w];}
+var s=sarb(new Date(t).getUTCFullYear());for(var i=0;i<s.length;i++){if(s[i][0]===t){return s[i][1];}}return null;}
+function fmt(t){var d=new Date(t);return Z[d.getUTCDay()]+", "+d.getUTCDate()+" "+L[d.getUTCMonth()]+" "+d.getUTCFullYear();}
+var inp=document.getElementById("zi-data"),out=document.getElementById("zi-rez");
+function calc(){var v=inp.value;out.textContent="";if(!v){return;}
+var p=v.split("-"),y=+p[0];if(y<2024||y>2099){out.textContent="Verificatorul acoperă anii 2024–2099.";return;}
+var t=dayMs(y,+p[1],+p[2]),m=motiv(t),Dz=86400000;
+if(!m){out.textContent=fmt(t)+": zi lucrătoare. Un termen care se împlinește în această zi nu se prelungește.";return;}
+var n=t;while(motiv(n)){n+=Dz;}
+out.textContent=fmt(t)+": zi nelucrătoare ("+m+"). Un termen care se împlinește în această zi se prelungește până în prima zi lucrătoare care urmează: "+fmt(n)+".";}
+inp.addEventListener("input",calc);inp.addEventListener("change",calc);
+})();
+</script>
+<h2>Sărbătorile legale în care nu se lucrează</h2>
+<p>Art. 139 alin. (1) din Codul muncii enumeră zilele de sărbătoare legală: 1 și 2 ianuarie; 6 ianuarie (Boboteaza); 7 ianuarie (Sfântul Ioan Botezătorul); 24 ianuarie; Vinerea Mare; prima și a doua zi de Paști; 1 mai; 1 iunie; prima și a doua zi de Rusalii; Adormirea Maicii Domnului; 30 noiembrie; 1 decembrie; prima și a doua zi de Crăciun. Legea nu dă datele Paștelui, ale Rusaliilor și a Adormirii Maicii Domnului; tabelele și verificatorul folosesc calendarul ortodox.</p>
+<h3>Sărbători legale în 2026</h3><div class="tw"><table><thead><tr><th>Data</th><th>Ziua</th><th>Sărbătoarea</th><th>Observație</th></tr></thead><tbody><tr><td>01.01.2026</td><td>joi</td><td>Anul Nou, prima zi</td><td class="t"></td></tr><tr><td>02.01.2026</td><td>vineri</td><td>Anul Nou, a doua zi</td><td class="t"></td></tr><tr><td>06.01.2026</td><td>marți</td><td>Botezul Domnului (Boboteaza)</td><td class="t"></td></tr><tr><td>07.01.2026</td><td>miercuri</td><td>Soborul Sfântului Ioan Botezătorul</td><td class="t"></td></tr><tr><td>24.01.2026</td><td>sâmbătă</td><td>Ziua Unirii Principatelor Române</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>10.04.2026</td><td>vineri</td><td>Vinerea Mare</td><td class="t"></td></tr><tr><td>12.04.2026</td><td>duminică</td><td>Paștele ortodox, prima zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>13.04.2026</td><td>luni</td><td>Paștele ortodox, a doua zi</td><td class="t"></td></tr><tr><td>01.05.2026</td><td>vineri</td><td>Ziua Muncii</td><td class="t"></td></tr><tr><td>31.05.2026</td><td>duminică</td><td>Rusaliile, prima zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>01.06.2026</td><td>luni</td><td>1 iunie</td><td class="t"></td></tr><tr><td>01.06.2026</td><td>luni</td><td>Rusaliile, a doua zi</td><td class="t"></td></tr><tr><td>15.08.2026</td><td>sâmbătă</td><td>Adormirea Maicii Domnului</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>30.11.2026</td><td>luni</td><td>Sfântul Apostol Andrei</td><td class="t"></td></tr><tr><td>01.12.2026</td><td>marți</td><td>Ziua Națională a României</td><td class="t"></td></tr><tr><td>25.12.2026</td><td>vineri</td><td>Crăciunul, prima zi</td><td class="t"></td></tr><tr><td>26.12.2026</td><td>sâmbătă</td><td>Crăciunul, a doua zi</td><td class="t">cade într-o zi de weekend</td></tr></tbody></table></div><h3>Sărbători legale în 2027</h3><div class="tw"><table><thead><tr><th>Data</th><th>Ziua</th><th>Sărbătoarea</th><th>Observație</th></tr></thead><tbody><tr><td>01.01.2027</td><td>vineri</td><td>Anul Nou, prima zi</td><td class="t"></td></tr><tr><td>02.01.2027</td><td>sâmbătă</td><td>Anul Nou, a doua zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>06.01.2027</td><td>miercuri</td><td>Botezul Domnului (Boboteaza)</td><td class="t"></td></tr><tr><td>07.01.2027</td><td>joi</td><td>Soborul Sfântului Ioan Botezătorul</td><td class="t"></td></tr><tr><td>24.01.2027</td><td>duminică</td><td>Ziua Unirii Principatelor Române</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>30.04.2027</td><td>vineri</td><td>Vinerea Mare</td><td class="t"></td></tr><tr><td>01.05.2027</td><td>sâmbătă</td><td>Ziua Muncii</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>02.05.2027</td><td>duminică</td><td>Paștele ortodox, prima zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>03.05.2027</td><td>luni</td><td>Paștele ortodox, a doua zi</td><td class="t"></td></tr><tr><td>01.06.2027</td><td>marți</td><td>1 iunie</td><td class="t"></td></tr><tr><td>20.06.2027</td><td>duminică</td><td>Rusaliile, prima zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>21.06.2027</td><td>luni</td><td>Rusaliile, a doua zi</td><td class="t"></td></tr><tr><td>15.08.2027</td><td>duminică</td><td>Adormirea Maicii Domnului</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>30.11.2027</td><td>marți</td><td>Sfântul Apostol Andrei</td><td class="t"></td></tr><tr><td>01.12.2027</td><td>miercuri</td><td>Ziua Națională a României</td><td class="t"></td></tr><tr><td>25.12.2027</td><td>sâmbătă</td><td>Crăciunul, prima zi</td><td class="t">cade într-o zi de weekend</td></tr><tr><td>26.12.2027</td><td>duminică</td><td>Crăciunul, a doua zi</td><td class="t">cade într-o zi de weekend</td></tr></tbody></table></div>
+<p class="t">Textul legii mai prevede două zile libere pentru fiecare dintre cele 3 sărbători religioase anuale ale cultelor legale necreștine, pentru persoanele care aparțin acestora. Ele nu sunt zile nelucrătoare pentru toți și nu apar în tabele.</p>
+<h2>Cum se folosește în birou</h2>
+<ul>
+<li>La fiecare termen din dosar se trece ultima zi calculată după art. 181 alin. (1), apoi se verifică dacă ea cade într-o zi nelucrătoare.</li>
+<li>Termenele din executarea silită (perimare, contestații, poprire) sunt adunate în ghidul de termene al depozitului de date deschise.</li>
+<li>Calculul unui termen dintr-un dosar rămâne al executorului; fișa arată regula și lista zilelor.</li>
+</ul>
+
+<section class="temei" aria-labelledby="temei-h">
+<h2 id="temei-h">Temei legal</h2>
+<ul><li>Codul de procedură civilă, art. 181 alin. (1) pct. 1–3 și alin. (2): calculul termenelor; prelungirea termenului care se împlinește într-o zi nelucrătoare</li><li>Codul muncii, art. 139 alin. (1): zilele de sărbătoare legală în care nu se lucrează; alin. (4): zilele libere stabilite prin hotărâre a Guvernului pentru personalul din sistemul bugetar</li><li>Art. 139 alin. (1) numește Paștele, Rusaliile și Adormirea Maicii Domnului fără dată; datele din tabele sunt cele din calendarul ortodox (Paște: 12 aprilie 2026 și 2 mai 2027; Adormirea Maicii Domnului: 15 august).</li></ul>
+<p class="t" style="margin:10px 0 0">Verificat la 15.12.2026</p>
+</section>
+<p class="guide no-print">Ghid complet pe execwise.ro: <a href="https://execwise.ro/ghiduri/termene-executare-silita">Termenele din executarea silită pe care le urmărește biroul</a></p>
+</main>
+<footer class="site-foot"><div class="in">Trusa executorului · ExecWise · <a href="https://creativecommons.org/licenses/by/4.0/deed.ro">CC BY 4.0</a> · <a href="https://execwise.ro">execwise.ro</a></div></footer>
+</body>
+</html>

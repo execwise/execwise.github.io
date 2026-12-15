@@ -111,3 +111,9 @@ a.tool .go{font-weight:600;color:var(--accent)}
   .chk-list li{padding:6pt 0}
   .temei{margin-top:16pt}
 }
+.verif{border:1px solid var(--line);border-radius:var(--R);padding:6px 22px 16px;margin:24px 0;background:#fff}
+.verif h2{margin-top:14px}
+.verif input[type=date]{font:inherit;padding:8px 10px;border:1px solid #8a847f;border-radius:var(--r);background:#fff;color:var(--text)}
+.verif-rez{font-weight:600;background:var(--accent-l);border-radius:var(--r);padding:10px 14px;min-height:0}
+.verif-rez:empty{display:none}
+.blk{break-inside:avoid}
