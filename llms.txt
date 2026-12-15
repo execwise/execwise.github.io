@@ -1,0 +1,15 @@
+# Trusa executorului
+
+> Fișe imprimabile pentru birourile de executori judecătorești: verificări, grile și matrice, gata de bifat, completat și tipărit. Limba: română. Licență: CC BY 4.0. Editor: ExecWise (https://execwise.ro).
+
+## Fișe
+
+- [Fișa de verificare a perimării executării silite](https://execwise.github.io/perimare/): Ce verifică biroul în fiecare dosar ca executarea să nu se perime. PDF: https://execwise.github.io/assets/pdf/perimare.pdf
+- [Fișa imprimabilă a onorariului executorului](https://execwise.github.io/onorariu/): Grila onorariului maxim, cotele TVA și fișa de calcul pe dosar. PDF: https://execwise.github.io/assets/pdf/onorariu.pdf
+- [Caietul de probă pentru alegerea aplicației](https://execwise.github.io/alegerea-aplicatiei/): Ce se verifică pe dosarele biroului în perioada de probă a unei aplicații. PDF: https://execwise.github.io/assets/pdf/alegerea-aplicatiei.pdf
+- [Fișa de portabilitate a datelor biroului](https://execwise.github.io/portabilitatea-datelor/): Ce date pleacă odată cu biroul, în ce formate, și ce se scrie în contract. PDF: https://execwise.github.io/assets/pdf/portabilitatea-datelor.pdf
+- [Matricea de roluri într-un birou de executor](https://execwise.github.io/roluri/): Cine decide, cine pregătește și cine consultă în fiecare activitate a biroului. PDF: https://execwise.github.io/assets/pdf/roluri.pdf
+
+## Date
+
+- Grila onorariului și cotele TVA vin din depozitul de date executare-silita-ro (onorariu-grila.json, cote-tva.json), publicat de ExecWise pe https://github.com/execwise/executare-silita-ro.

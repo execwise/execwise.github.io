@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://execwise.github.io/sitemap.xml
